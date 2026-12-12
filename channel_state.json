@@ -1,10 +1,561 @@
 {
-  "last_run": null,
-  "total_published": 0,
-  "published_topics": [],
-  "analytics_history": [],
+  "last_run": "2026-12-12T12:16:11.943275Z",
+  "total_published": 1,
+  "published_topics": [
+    "روبوت يتشكل بنفسه لإلغاء رسوم التوصيل!"
+  ],
+  "analytics_history": [
+    {
+      "date": "2026-12-12T12:16:11.943275Z",
+      "title": "روبوت يتشكل بنفسه لإلغاء رسوم التوصيل!",
+      "llm": "Google_AI_gemini-3.6-flash",
+      "tts": "Groq_Orpheus_TwoSpeaker_1",
+      "source": "TechCrunch",
+      "company": "Hyprlabs",
+      "style_profile": {
+        "topic_category": "robotics_cars",
+        "hook_type": "daily_pain",
+        "mood": "upbeat",
+        "ending_type": "clean_payoff",
+        "primary_set": "street"
+      },
+      "whisper_segments": 9,
+      "stats": {
+        "duration_sec": 30.3,
+        "scenes": 9,
+        "engine": "trickat-stickman-full-world-9x16"
+      },
+      "upload": {
+        "status": "uploaded",
+        "video_id": "ict7cGhdo1Q"
+      },
+      "fb": {
+        "status": "published",
+        "video_id": "1713518680350393"
+      },
+      "ig": {
+        "status": "published",
+        "media_id": "18133697521873724"
+      }
+    }
+  ],
   "longform_history": [],
-  "longform_job": null,
+  "longform_job": {
+    "created_at": "2026-12-12T12:18:55.866041Z",
+    "stage": "ch_0_1",
+    "llm_used": "Google_AI_gemini-3.6-flash",
+    "title": "سر الروبوت المتحول: نهاية رسوم التوصيل في مدن المستقبل",
+    "description": "تحقيق وثائقي يسلط الضوء على مشروع شركة Hyprlabs الجديد لمؤسس Zoox السابق، والذي يطور روبوتات توصيل متحولة لإلغاء رسوم الشحن، مع مناقشة تحديات البنية التحتية والذكاء الاصطناعي استناداً لتقارير TechCrunch وThe Verge.",
+    "tags": [
+      "تقنية",
+      "روبوتات",
+      "ذكاء اصطناعي",
+      "توصيل آلي",
+      "مدن المستقبل"
+    ],
+    "company_name": "Hyprlabs",
+    "source_name": "TechCrunch",
+    "mood": "mystery",
+    "chapters": [
+      {
+        "chapter_title": "لغز رسوم التوصيل والمبتكر المتمرد",
+        "scenes": [
+          {
+            "speaker": "Hero",
+            "shot_kind": "wide",
+            "world_set": "street",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "bulb",
+            "text": "هل تساءلت يوماً لماذا ندفع رسوم توصيل توازي قيمة الوجبة أحياناً؟",
+            "keyword": "رسوم التوصيل",
+            "card_title": "تكلفة الشحن",
+            "card_fact": "تشكل أجور التوصيل 30% من قيمة الطلبات"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "closeup",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "gear",
+            "text": "لأن العنصر البشري والوقود يستهلكان معظم ميزانية شركات الشحن والتوصيل.",
+            "keyword": "العنصر البشري",
+            "card_title": "التكاليف التشغيلية",
+            "card_fact": "الوقود والرواتب تستهلك معظم ميزانيات اللوجستيات"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "table",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "present",
+            "prop_icon": "laptop",
+            "text": "مؤسس شركة زوكس السابق قرر إنهاء هذه المعاناة بتصميم غير مسبوق.",
+            "keyword": "تيم كينتلي",
+            "card_title": "ابتكار جديد",
+            "card_fact": "مؤسس Zoox يطلق مشروع Hyprlabs"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "walk",
+            "world_set": "street",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "walk",
+            "prop_icon": "box",
+            "text": "مشروعه الجديد هايبر لابز يقدم روبوتاً يتحول شكلياً ويلغي الرسوم تماماً.",
+            "keyword": "روبوت متحول",
+            "card_title": "توصيل مجاني",
+            "card_fact": "نموذج عمل يلغي رسوم التوصيل للمستهلك"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "chart",
+            "world_set": "office",
+            "time_of_day": "night",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "chart",
+            "text": "هذا التحول الهندسي قد يغير خارطة التجارة الإلكترونية في مدننا المستقبلي.",
+            "keyword": "التجارة الإلكترونية",
+            "card_title": "تحول السوق",
+            "card_fact": "إعادة هيكلة قطاع التوصيل العالمي"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "versus",
+            "world_set": "skyline",
+            "time_of_day": "night",
+            "emotion": "dramatic",
+            "pose": "present",
+            "prop_icon": "warning",
+            "text": "لكن التحدي الحقيقي يكمن في مدى قدرة المدن على استيعابها.",
+            "keyword": "تحدي المدن",
+            "card_title": "تحديات الشوارع",
+            "card_fact": "الازدحام والتنظيم التشريعي يعوق التوسع"
+          }
+        ]
+      },
+      {
+        "chapter_title": "الهندسة السحرية.. الروبوت المتحول",
+        "scenes": [
+          {
+            "speaker": "Hero",
+            "shot_kind": "closeup",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "bulb",
+            "text": "كيف يمكن لآلة واحدة أن تتكيف مع جميع أشكال الطرود المختلفة؟",
+            "keyword": "تكيف الآلة",
+            "card_title": "المرونة الهندسية",
+            "card_fact": "تصميم يتغير حسب حجم الحمولات"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "wide",
+            "world_set": "street",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "present",
+            "prop_icon": "gear",
+            "text": "الروبوت ينكمش ويتمدد ذكياً ليتناسب مع الرصيف ونوعية الشحنة المنقولة.",
+            "keyword": "تغير الشكل",
+            "card_title": "تقنية Shape-Shifting",
+            "card_fact": "تعديل الحجم آلياً أثناء السير"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "icon",
+            "world_set": "home",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "shield",
+            "text": "هذا يعني تقليل الحوادث المرورية وتوفير المساحة أثناء التحرك في الزحام.",
+            "keyword": "تقليل الحوادث",
+            "card_title": "أمان الأرصفة",
+            "card_fact": "تقليل المساحة المشغولة بنسبة 40%"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "counter",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "chip",
+            "text": "كما أن الذكاء الاصطناعي يوجه الحركة بتوازن فائق دون التدخل البشري.",
+            "keyword": "توجيه ذكي",
+            "card_title": "قيادة ذاتية",
+            "card_fact": "خوارزميات ملاحة فائقة الدقة"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "walk",
+            "world_set": "street",
+            "time_of_day": "dusk",
+            "emotion": "confident",
+            "pose": "walk",
+            "prop_icon": "wrench",
+            "text": "الابتكار لا يتوقف عند الشكل بل يمتد إلى خفض تكلفة التشغيل.",
+            "keyword": "خفض التكلفة",
+            "card_title": "كفاءة الطاقة",
+            "card_fact": "استهلاك أقل للبطاريات بنسبة 50%"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "table",
+            "world_set": "home",
+            "time_of_day": "dusk",
+            "emotion": "confident",
+            "pose": "present",
+            "prop_icon": "battery",
+            "text": "بالفعل، فالصيانة الذكية تضمن بقاء الآلات في الخدمة لسنوات طويلة.",
+            "keyword": "صيانة ذكية",
+            "card_title": "استدامة التشغيل",
+            "card_fact": "عمر افتراضي أطول ثلاث مرات"
+          }
+        ]
+      },
+      {
+        "chapter_title": "حرب الضوضاء والبنية التحتية",
+        "scenes": [
+          {
+            "speaker": "Hero",
+            "shot_kind": "wide",
+            "world_set": "skyline",
+            "time_of_day": "night",
+            "emotion": "tense",
+            "pose": "explain",
+            "prop_icon": "warning",
+            "text": "تخيل أن التكنولوجيا ذاتها تسبب أحياناً ضوضاء تزعج السكان في أحيائهم.",
+            "keyword": "ضوضاء التقنية",
+            "card_title": "إزعاج الأحياء",
+            "card_fact": "شكاوى متزايدة من الضجيج التقني"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "chart",
+            "world_set": "office",
+            "time_of_day": "night",
+            "emotion": "tense",
+            "pose": "explain",
+            "prop_icon": "server",
+            "text": "مثلما تعاني مراكز بيانات سبيس إكس من شكاوى الجيران بسبب الضجيج.",
+            "keyword": "سبيس إكس",
+            "card_title": "مراكز البيانات",
+            "card_fact": "جدار بارتفاع 64 قدماً لعزل الصوت"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "versus",
+            "world_set": "street",
+            "time_of_day": "night",
+            "emotion": "tense",
+            "pose": "present",
+            "prop_icon": "question",
+            "text": "وهنا يظهر السؤال: هل البنية التحتية جاهزة لهذه الآلات الذكية؟",
+            "keyword": "البنية التحتية",
+            "card_title": "جاهزية المدن",
+            "card_fact": "الحاجة لممرات روبوتية خاصة"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "closeup",
+            "world_set": "street",
+            "time_of_day": "night",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "wall",
+            "text": "بناء الجدران أو عزل الضوضاء أسهل بكثير من تنظيم حركة الشوارع.",
+            "keyword": "عزل الضوضاء",
+            "card_title": "حلول هندسية",
+            "card_fact": "حواجز صوتية فائقة الارتفاع"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "table",
+            "world_set": "office",
+            "time_of_day": "night",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "map",
+            "text": "الروبوتات تحتاج ممرات خاصة وآمنة لتفادي الصدام مع المشاة والمستجيبين.",
+            "keyword": "سلامة المشاة",
+            "card_title": "ممرات آمنة",
+            "card_fact": "تخطيط مسارات خاصة للآلات"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "walk",
+            "world_set": "street",
+            "time_of_day": "night",
+            "emotion": "confident",
+            "pose": "walk",
+            "prop_icon": "shield",
+            "text": "أنظمتنا البرمجية المتقدمة تضمن أعلى مستويات الأمان والسلامة في الأحياء.",
+            "keyword": "أمان برمجي",
+            "card_title": "حماية شاملة",
+            "card_fact": "حساسات استشعار لتفادي عقبات الطريق"
+          }
+        ]
+      },
+      {
+        "chapter_title": "اقتصاد الصفر.. كيف يربح الجميع؟",
+        "scenes": [
+          {
+            "speaker": "Hero",
+            "shot_kind": "counter",
+            "world_set": "home",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "dollar",
+            "text": "كيف ستجني الشركات الأرباح إذا كانت خدمات التوصيل مجانية بالكامل؟",
+            "keyword": "أرباح الشركات",
+            "card_title": "نموذج الربح",
+            "card_fact": "البحث عن بدائل لرسوم التوصيل"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "wide",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "present",
+            "prop_icon": "card",
+            "text": "الاعتماد على الاشتراكات والرعاية التجارية يحل محل الرسوم المباشرة للعميل.",
+            "keyword": "اشتراكات رعاية",
+            "card_title": "مصادر الدخل",
+            "card_fact": "تحويل التكلفة إلى اشتراكات تجارية"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "closeup",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "graph",
+            "text": "تخفيض التكاليف بنسبة تسعين بالمائة يمنح المتاجر هامش ربح أعلى.",
+            "keyword": "هامش الربح",
+            "card_title": "توفير التكاليف",
+            "card_fact": "توفير يصل إلى 90% في التوصيل"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "chart",
+            "world_set": "home",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "tag",
+            "text": "وهذا ينعكس على المستهلك النهائي عبر خصومات كبيرة وعروض مغرية.",
+            "keyword": "عروض خصم",
+            "card_title": "فائدة العميل",
+            "card_fact": "أسعار وجبات وخدمات أنخفض كلفة"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "icon",
+            "world_set": "home",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "present",
+            "prop_icon": "phone",
+            "text": "مثل الخصومات الشائعة حالياً عند دفع الوجبات باستخدام المحافظ الرقمية.",
+            "keyword": "محافظ رقمية",
+            "card_title": "دفع رقمي",
+            "card_fact": "عروض خصم 35% عبر Apple Pay"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "versus",
+            "world_set": "skyline",
+            "time_of_day": "dusk",
+            "emotion": "upbeat",
+            "pose": "explain",
+            "prop_icon": "rocket",
+            "text": "التحول الرقمي والآلي يعيد تشغيل الدورة الاقتصادية بشكل أكثر كفاءة.",
+            "keyword": "دورة اقتصادية",
+            "card_title": "اقتصاد آلي",
+            "card_fact": "تسريع وتيرة المعاملات التجارية"
+          }
+        ]
+      },
+      {
+        "chapter_title": "مستقبل الشوارع الذكية وحياتنا اليومية",
+        "scenes": [
+          {
+            "speaker": "Hero",
+            "shot_kind": "walk",
+            "world_set": "street",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "walk",
+            "prop_icon": "robot",
+            "text": "نحن نقترب بخطى سريعة من عالم تتولى فيه الآلات الخدمات.",
+            "keyword": "خدمات آلية",
+            "card_title": "عالم المستقل",
+            "card_fact": "أتمتة معظم الخدمات اللوجستية"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "table",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "lock",
+            "text": "لكن الثقة في هذه الآلات تتطلب التحقق من أمن البيانات.",
+            "keyword": "أمن البيانات",
+            "card_title": "أمان وتوثيق",
+            "card_fact": "حماية البيانات الشخصية والمسارات"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "wide",
+            "world_set": "office",
+            "time_of_day": "day",
+            "emotion": "confident",
+            "pose": "explain",
+            "prop_icon": "search",
+            "text": "تماماً كما تفعل جوجل الآن للتحقق من مصداقية المحتوى الرقمي.",
+            "keyword": "توثيق جوجل",
+            "card_title": "كشف التزيف",
+            "card_fact": "Google SynthID يتحقق من C2PA"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "closeup",
+            "world_set": "street",
+            "time_of_day": "day",
+            "emotion": "upbeat",
+            "pose": "present",
+            "prop_icon": "cpu",
+            "text": "الدمج بين الذكاء الاصطناعي والروبوتات سينتج مدناً أكثر مرونة وذكاء.",
+            "keyword": "مدن ذكية",
+            "card_title": "تكامل تقني",
+            "card_fact": "ربط الروبوتات بخوارزميات الذكاء الاصطناعي"
+          },
+          {
+            "speaker": "Hero",
+            "shot_kind": "chart",
+            "world_set": "skyline",
+            "time_of_day": "night",
+            "emotion": "mystery",
+            "pose": "explain",
+            "prop_icon": "question",
+            "text": "يبقى السؤال المفتوح: هل نحن مستعدون لمشاركة أرصفتنا مع الآلات؟",
+            "keyword": "سؤال مفتوح",
+            "card_title": "مستقبل المشاة",
+            "card_fact": "تعايش البشر والروبوتات في الشوارع"
+          },
+          {
+            "speaker": "Robot",
+            "shot_kind": "icon",
+            "world_set": "office",
+            "time_of_day": "night",
+            "emotion": "confident",
+            "pose": "present",
+            "prop_icon": "sparkles",
+            "text": "المستقبل قد بدأ بالفعل، وعلينا أن نكون جاهزين لاستقباله بحماس.",
+            "keyword": "بداية المستقبل",
+            "card_title": "حقبة جديدة",
+            "card_fact": "الابتكار يتجاوز التوقعات البشرية"
+          }
+        ]
+      }
+    ],
+    "promo_title": "هل انتهى عصر رسوم التوصيل للأبد؟",
+    "promo_scenes": [
+      {
+        "speaker": "Hero",
+        "shot_kind": "wide",
+        "world_set": "skyline",
+        "time_of_day": "night",
+        "emotion": "shocked",
+        "pose": "present",
+        "prop_icon": "warning",
+        "text": "هل تنتهي رسوم التوصيل للأبد بفضل الروبوتات؟",
+        "keyword": "رسوم التوصيل",
+        "card_title": "ثورة التوصيل",
+        "card_fact": "توصيل مجاني بالكامل"
+      },
+      {
+        "speaker": "Robot",
+        "shot_kind": "closeup",
+        "world_set": "street",
+        "time_of_day": "day",
+        "emotion": "confident",
+        "pose": "explain",
+        "prop_icon": "gear",
+        "text": "شاهد كيف ستتغير شوارعنا وروبوتات المستقبل اليوم.",
+        "keyword": "شوارع المستقبل",
+        "card_title": "روبوت متحول",
+        "card_fact": "تكنولوجيا Hyprlabs الجديدة"
+      },
+      {
+        "speaker": "Hero",
+        "shot_kind": "versus",
+        "world_set": "office",
+        "time_of_day": "day",
+        "emotion": "confident",
+        "pose": "explain",
+        "prop_icon": "box",
+        "text": "تقنيات جديدة تحول طريقة نقل الطرود والمأكولات!",
+        "keyword": "نقل الطرود",
+        "card_title": "لوجستيات جديدة",
+        "card_fact": "سرعة وتوفير غير مسبوق"
+      },
+      {
+        "speaker": "Robot",
+        "shot_kind": "icon",
+        "world_set": "street",
+        "time_of_day": "night",
+        "emotion": "upbeat",
+        "pose": "present",
+        "prop_icon": "chip",
+        "text": "الذكاء الاصطناعي يقود ثورة آليات التوصيل الذكية.",
+        "keyword": "ذكاء اصطناعي",
+        "card_title": "أتمتة كاملة",
+        "card_fact": "قيادة ذاتية بالكامل"
+      },
+      {
+        "speaker": "Hero",
+        "shot_kind": "walk",
+        "world_set": "street",
+        "time_of_day": "dusk",
+        "emotion": "mystery",
+        "pose": "walk",
+        "prop_icon": "question",
+        "text": "هل نرحب بالآلات المتحولة على أرصفة مدننا؟",
+        "keyword": "أرصفة المدن",
+        "card_title": "تحدي الأرصفة",
+        "card_fact": "تغيير شكل الشوارع"
+      },
+      {
+        "speaker": "Robot",
+        "shot_kind": "counter",
+        "world_set": "office",
+        "time_of_day": "night",
+        "emotion": "confident",
+        "pose": "present",
+        "prop_icon": "play",
+        "text": "تابع التحقيق الكامل الآن على قناتنا الرسمية!",
+        "keyword": "التحقيق الكامل",
+        "card_title": "اشترك الآن",
+        "card_fact": "وثائقي تقني متكامل"
+      }
+    ],
+    "completed_chapters": []
+  },
   "last_longform_date": null,
   "recent_errors": []
 }
