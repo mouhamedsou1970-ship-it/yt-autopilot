@@ -1,8 +1,9 @@
 {
-  "last_run": "2026-12-12T12:16:11.943275Z",
-  "total_published": 1,
+  "last_run": "2026-12-13T07:26:52.550769Z",
+  "total_published": 2,
   "published_topics": [
-    "روبوت يتشكل بنفسه لإلغاء رسوم التوصيل!"
+    "روبوت يتشكل بنفسه لإلغاء رسوم التوصيل!",
+    "ألعاب الفيديو توقف هجمات الذكاء الاصطناعي الخطيرة!"
   ],
   "analytics_history": [
     {
@@ -36,13 +37,51 @@
       "ig": {
         "status": "published",
         "media_id": "18133697521873724"
+      },
+      "yt_perf": {
+        "views": 1140,
+        "likes": 13,
+        "comments": 0
+      }
+    },
+    {
+      "date": "2026-12-13T07:26:52.550769Z",
+      "title": "ألعاب الفيديو توقف هجمات الذكاء الاصطناعي الخطيرة!",
+      "llm": "Google_AI_gemini-3.5-flash-lite",
+      "tts": "Groq_Orpheus_TwoSpeaker_1",
+      "source": "The Verge",
+      "company": "Tracebit",
+      "style_profile": {
+        "topic_category": "security_privacy",
+        "hook_type": "contradiction",
+        "mood": "tense",
+        "ending_type": "clean_payoff",
+        "primary_set": "office"
+      },
+      "whisper_segments": 9,
+      "stats": {
+        "duration_sec": 34.27,
+        "scenes": 9,
+        "engine": "trickat-stickman-full-world-9x16"
+      },
+      "upload": {
+        "status": "uploaded",
+        "video_id": "C2R4Oz9FZoY"
+      },
+      "fb": {
+        "status": "published",
+        "video_id": "1511748424203253"
+      },
+      "ig": {
+        "status": "published",
+        "media_id": "17999498337095626"
       }
     }
   ],
   "longform_history": [],
   "longform_job": {
     "created_at": "2026-12-12T12:18:55.866041Z",
-    "stage": "ch_0_1",
+    "stage": "ch_2_3",
     "llm_used": "Google_AI_gemini-3.6-flash",
     "title": "سر الروبوت المتحول: نهاية رسوم التوصيل في مدن المستقبل",
     "description": "تحقيق وثائقي يسلط الضوء على مشروع شركة Hyprlabs الجديد لمؤسس Zoox السابق، والذي يطور روبوتات توصيل متحولة لإلغاء رسوم الشحن، مع مناقشة تحديات البنية التحتية والذكاء الاصطناعي استناداً لتقارير TechCrunch وThe Verge.",
@@ -554,7 +593,10 @@
         "card_fact": "وثائقي تقني متكامل"
       }
     ],
-    "completed_chapters": []
+    "completed_chapters": [
+      0,
+      1
+    ]
   },
   "last_longform_date": null,
   "recent_errors": []
